@@ -37,3 +37,5 @@ local server, client = nexus.LoadProxy("Name")
 --lua
 local client = nexus.LoadProxy("Name")
 ```
+
+
