@@ -14,7 +14,7 @@ local server, client = nexus.GetProxy("Name")
 --lua
 local client = nexus.GetProxy("Name")
 ```
-
+##
 
 `nexus.GetPostProxy(name: string, timeout: number?): ServerProxy?, ClientProxy`
 
@@ -32,7 +32,7 @@ local server, client = nexus.GetProxy("Name")
 --lua
 local client = nexus.GetProxy("Name")
 ```
-
+##
 
 `nexus.LoadProxy(name: string): ServerProxy?, ClientProxy`
 
@@ -48,7 +48,7 @@ local server, client = nexus.LoadProxy("Name")
 --lua
 local client = nexus.LoadProxy("Name")
 ```
-
+##
 
 `nexus.GetHost(name: string, timeout: number?): Host`
 
@@ -59,7 +59,7 @@ Example :
 ```lua
 local host = nexus.GetHost("Name")
 ```
-
+##
 
 `nexus.LoadHost(name: string, link: string?): Host`
 
@@ -70,7 +70,7 @@ Example :
 ```lua
 local host = nexus.LoadHost("Name","name")
 ```
-
+##
 
 `nexus.GetNode(name: string, timeout: number?): Node`
 
@@ -81,7 +81,7 @@ Example :
 ```lua
 local node = nexus.GetNode("name")
 ```
-
+##
 
 `nexus.LoadNode(name: string, link: string?): Node`
 
@@ -92,7 +92,7 @@ Example :
 ```lua
 local node = nexus.LoadNode("name","Name")
 ```
-
+##
 
 `nexus.CheckType(argsTable: {any : any}, typeTable: {any : any}, hook: (status: string) -> ()|nil))`
 
@@ -104,7 +104,7 @@ Example :
 nexus.CheckType({"hi"},{"string"}) --false, wont call hook
 nexus.CheckType({1},{"string"}, print) --true, prints the status code
 ```
-
+##
 
 `nexus.CheckTypeOf(argsTable: {any : any}, typeTable: {any : any}, hook: (status: string) -> ()|nil))`
 
@@ -116,4 +116,4 @@ Example :
 nexus.CheckTypeOf({game},{"Instance"}) --false, wont call hook
 nexus.CheckTypeOf({1},{"Instance"}, print) --true, prints the status code
 ```
-
+##
